@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IA Tools Hub: Arsenal de Especialistas</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        /* 1. Estilos Globales y Fondo */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #1a1e27; /* Fondo azul muy oscuro */
+            color: #f0f0f0; /* Texto claro */
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        .section-container {
+            max-width: 1000px;
+            margin: 50px auto;
+            padding: 0 20px; /* Padding horizontal para móviles */
+        }
+
+        /* 2. Encabezados y Barras Destacadas */
+        .main-title, .section-title {
+            font-weight: 600;
+            font-size: clamp(2em, 5vw, 2.5em); /* Responsividad en el tamaño de fuente */
+            margin-bottom: 5px;
+            display: flex; 
+            align-items: center;
+        }
+
+        .subtitle {
+            font-weight: 300;
+            color: #b0b0b0;
+            margin-bottom: 30px;
+        }
+
+        .highlight-bar {
+            display: block;
+            width: 4px; 
+            height: 35px; 
+            background-color: #4db8ff; /* Azul brillante */
+            margin-right: 15px;
+            min-height: 35px; /* Asegura la altura mínima */
+        }
+
+        /* 3. Estilos de la Tabla (Sección 1) */
+        .table-wrapper {
+            background-color: #242a35; /* Fondo ligeramente más claro que el body */
+            border-radius: 8px;
+            overflow-x: auto; /* Permite scroll horizontal en móviles */
+        }
+
+        .ia-table {
+            width: 100%;
+            border-collapse: collapse;
+            min-width: 600px; /* Asegura que la tabla no sea demasiado estrecha */
+        }
+
+        .ia-table th, .ia-table td {
+            padding: 20px 25px;
+            text-align: left;
+            border-bottom: 1px solid #333d4f; 
+        }
+        
+        /* Eliminar borde de la última fila */
+        .ia-table tbody tr:last-child td {
+            border-bottom: none;
+        }
+
+        .ia-table th {
+            background-color: #242a35; 
+            color: #4db8ff; 
+            font-weight: 600;
+            font-size: 0.9em;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .ia-name {
+            font-weight: 600;
+            color: #e0e0e0;
+        }
+
+        .ia-alias {
+            font-size: 0.8em;
+            font-weight: 400;
+            color: #8899a6;
+        }
+
+        .ia-superpower {
+            color: #f0f0f0;
+            font-weight: 400;
+        }
+
+        /* 4. Estilos de Tarjetas (Sección 2) */
+        .card-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .ia-card {
+            background-color: #242a35;
+            padding: 30px;
+            border-radius: 8px;
+            text-align: center;
+            border: 1px solid transparent; 
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+            text-decoration: none; /* Para usar la tarjeta como un enlace */
+            display: block;
+        }
+
+        .ia-card:hover {
+            border: 1px solid #4db8ff; 
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(77, 184, 255, 0.15);
+            cursor: pointer;
+        }
+
+        .card-icon {
+            font-size: 3em;
+            color: #4db8ff;
+            margin-bottom: 10px;
+        }
+
+        .card-title {
+            font-size: 1.5em;
+            font-weight: 600;
+            color: #4db8ff;
+            margin-bottom: 5px;
+        }
+
+        .card-desc {
+            color: #b0b0b0;
+            font-size: 0.95em;
+            margin-bottom: 20px;
+        }
+
+        .tool-tag {
+            display: inline-block;
+            background-color: rgba(77, 184, 255, 0.1);
+            color: #4db8ff;
+            padding: 5px 12px;
+            border-radius: 4px;
+            font-size: 0.8em;
+            font-weight: 500;
+            margin: 5px;
+        }
+
+        /* 5. Footer */
+        footer {
+            text-align: center;
+            padding: 30px;
+            font-size: 0.8em;
+            color: #6a7482;
+            border-top: 1px solid #333d4f;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <section class="section-container table-section">
+            <h1 class="main-title"><span class="highlight-bar"></span> El Arsenal Gratuito y "Secretos" de 2025</h1>
+            <p class="subtitle">No necesitas pagar suscripciones caras si sabes qué herramienta usar.</p>
+            <div class="table-wrapper">
+                <table class="ia-table">
+                    <thead>
+                        <tr>
+                            <th style="width: 25%;">IA / HERRAMIENTA</th>
+                            <th style="width: 75%;">SUPERPODER / USO ESPECÍFICO</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>
+                                <div class="ia-name">Mistral AI</div>
+                                <div class="ia-alias">(Le Chat)</div>
+                            </td>
+                            <td class="ia-superpower">
+                                **Velocidad y Cálculo Simple.** Es ultraligera y rápida. Perfecta para matemáticas básicas, lógica rápida o traducciones instantáneas sin esperas.
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <div class="ia-name">LMArena</div>
+                                <div class="ia-alias">(Chatbot Arena)</div>
+                            </td>
+                            <td class="ia-superpower">
+                                **El "Hack" para modelos Premium.** Te permite usar gratis GPT-5.1 (high), Gemini 3 Pro y Claude Sonnet 4 en modo "Side by side". Ideal para probarlos sin pagar.
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <div class="ia-name">Kimi 2</div>
+                                <div class="ia-alias">(Moonshot)</div>
+                            </td>
+                            <td class="ia-superpower">
+                                **Memoria Infinita.** Destaca por su enorme ventana de contexto. Súbele libros enteros, PDFs legales de 100 páginas o bases de código y lo leerá todo.
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <div class="ia-name">Qwen 2.5</div>
+                                <div class="ia-alias">(Alibaba)</div>
+                            </td>
+                            <td class="ia-superpower">
+                                **El Rey del Open Source.** Rendimiento similar a GPT-4 pero totalmente gratuito y abierto. Excelente capacidad multilingüe y de razonamiento.
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <hr>
+
+        <section class="section-container card-section">
+            <h2 class="section-title"><span class="highlight-bar"></span> Elige tu Herramienta</h2>
+            <div class="card-grid">
+                <a href="#" class="ia-card">
+                    <div class="card-icon">&lt;/&gt;</div>
+                    <div class="card-title">Programación</div>
+                    <p class="card-desc">Lógica estructurada y sintaxis.</p>
+                    <div class="tool-tag">Claude 3.5 / Copilot</div>
+                </a>
+
+                <a href="#" class="ia-card">
+                    <div class="card-icon">&radic;x</div>
+                    <div class="card-title">Matemáticas & Lógica</div>
+                    <p class="card-desc">Razonamiento complejo y cálculo.</p>
+                    <div class="tool-tag">Gemini 3 Pro</div>
+                </a>
+
+                <a href="#" class="ia-card">
+                    <div class="card-icon">&#x1F50D;</div>
+                    <div class="card-title">Investigación</div>
+                    <p class="card-desc">Búsqueda y síntesis de datos.</p>
+                    <div class="tool-tag">Perplexity / GPT-5.1</div>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>IA Tools Hub © 2025 | Diseñado para la eficiencia.</p>
+    </footer>
+</body>
+</html>
